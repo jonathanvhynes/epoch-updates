@@ -1,0 +1,9 @@
+[
+  {
+    "id": "welcome_gift_01",
+    "title": "Welcome to EPOCH!",
+    "body": "Thanks for being one of the first to test the Alpha. Here's a starter gift to build your first deck!",
+    "date": "2026-12-11",
+    "reward": { "credits": 500, "packs": { "dual": 3 }, "cards": [] }
+  }
+]
